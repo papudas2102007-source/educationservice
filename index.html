@@ -1,87 +1,131 @@
-
 <!DOCTYPE html>
 <html lang="bn">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Anubhab Das | Education Service</title>
+<title>Education Service</title>
 
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
+*{box-sizing:border-box}
 body{
- font-family:Arial,sans-serif;
- background:#fffdf8;
- color:#222;
- line-height:1.6;
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:#fffdf7;
+  color:#333;
 }
 header{
- background:#fff;
- padding:15px 5%;
- display:flex;
- align-items:center;
- justify-content:space-between;
- gap:12px;
- flex-wrap:wrap;
- border-bottom:2px solid #d4af37;
- position:sticky;
- top:0;
- z-index:10;
+  background:#fff;
+  padding:12px 18px;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  box-shadow:0 2px 12px #0001;
+  border-bottom:3px solid #d6a637;
 }
-.logo{font-size:21px;font-weight:bold;color:#a47b12}
+.logo{
+  width:58px;height:58px;
+  border-radius:50%;
+  object-fit:cover;
+  border:3px solid #d6a637;
+}
+header h2{margin:0;color:#9b7017;font-size:21px}
+header p{margin:4px 0 0;font-size:12px;color:#666}
+
+nav{
+  background:#9b7017;
+  padding:12px;
+  display:flex;
+  justify-content:center;
+  gap:22px;
+  flex-wrap:wrap;
+}
 nav a{
- color:#222;text-decoration:none;
- margin:5px 8px;font-size:14px;
+  color:white;text-decoration:none;
+  font-weight:bold;font-size:14px;
 }
+
 .hero{
- padding:35px 6%;
- text-align:center;
- background:linear-gradient(120deg,#fff8e5,#fff);
+  padding:22px 14px;
+  text-align:center;
+  background:#fff8e7;
 }
-.profile{
- width:110px;height:110px;border-radius:50%;
- border:4px solid #d4af37;
- margin:auto auto 12px;
- display:flex;align-items:center;justify-content:center;
- background:#f5e6bd;color:#8b6815;font-size:30px;
-}
-.hero h1{color:#9b7515;font-size:28px}
-.hero p{margin:8px 0 18px}
+.hero h1{color:#9b7017;margin:5px 0 8px}
+.hero p{margin:0;color:#555}
+
 .slider{
- max-width:850px;margin:22px auto 0;
- height:190px;border-radius:16px;
- display:flex;align-items:center;justify-content:center;
- background:linear-gradient(120deg,#b58a26,#f8e7b0,#9b741b);
- color:#fff;text-align:center;padding:20px;
- font-size:23px;font-weight:bold;
+  width:100%;
+  max-width:900px;
+  margin:18px auto;
+  padding:0 12px;
 }
-.btn{
- display:inline-block;background:#b58a26;color:white;
- padding:11px 22px;border-radius:7px;
- text-decoration:none;margin-top:10px;
+.slider img{
+  display:block;
+  width:100%;
+  height:300px;
+  object-fit:cover;
+  border-radius:14px;
+  border:3px solid #d6a637;
+  box-shadow:0 5px 18px #0002;
 }
-section{padding:35px 6%;text-align:center}
-.section-title{font-size:24px;color:#9b7515;margin-bottom:20px}
+
+.section{
+  padding:25px 15px;
+  max-width:1000px;
+  margin:auto;
+}
+.section h2{
+  text-align:center;
+  color:#9b7017;
+  margin:0 0 20px;
+}
 .services{
- display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
- gap:16px;max-width:1000px;margin:auto;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(145px,1fr));
+  gap:14px;
 }
 .service{
- background:#fff;border:1px solid #ead9a6;
- border-radius:12px;padding:22px 14px;
- box-shadow:0 3px 12px #00000008;
+  background:white;
+  border:1px solid #ead9ad;
+  border-radius:12px;
+  padding:18px 10px;
+  text-align:center;
+  box-shadow:0 3px 12px #0000000c;
 }
-.service h3{color:#8e6917;margin-bottom:8px}
-.service p{font-size:14px;color:#555}
-.about{background:#fff8e8}
+.service h3{font-size:15px;color:#76530c}
+.service button{
+  background:#b88620;
+  color:white;border:0;
+  border-radius:7px;
+  padding:10px 15px;
+  font-weight:bold;
+  cursor:pointer;
+}
+.service button:hover{background:#805b0d}
+
+#serviceDetails{
+  display:none;
+  margin-top:20px;
+  padding:18px;
+  background:#fff5dc;
+  border:1px solid #d6a637;
+  border-radius:12px;
+  text-align:center;
+}
+#serviceDetails h3{color:#9b7017}
+#serviceDetails button{
+  background:#9b7017;color:white;
+  border:0;padding:9px 16px;
+  border-radius:6px;cursor:pointer;
+}
+
 footer{
- background:#222;color:#fff;text-align:center;
- padding:20px;font-size:14px;
+  background:#8b6416;color:white;
+  text-align:center;padding:20px;
+  margin-top:25px;font-size:14px;
 }
 @media(max-width:600px){
- header{justify-content:center}
- nav{text-align:center}
- .hero h1{font-size:24px}
- .slider{height:150px;font-size:19px}
+  .slider img{height:210px}
+  header h2{font-size:18px}
 }
 </style>
 </head>
@@ -89,107 +133,100 @@ footer{
 <body>
 
 <header>
- <div class="logo">ANUBHAB DAS</div>
- <nav>
-  <a href="#home">হোম</a>
-  <a href="#services">সার্ভিস</a>
-  <a href="#about">আমাদের সম্পর্কে</a>
-  <a href="#contact">যোগাযোগ</a>
- </nav>
+  <img class="logo" src="logo.png" alt="Education Service Logo">
+  <div>
+    <h2>Education Service</h2>
+    <p>আপনার বিশ্বস্ত ডিজিটাল পরিষেবা কেন্দ্র</p>
+  </div>
 </header>
 
-<div class="hero" id="home">
- 
-  <div class="profile">
-  <img src="file_0000000093888211a6e919e61c3aaabd.png" alt="Logo">
-  </div>
- <h1>অনুভব দাস</h1>
- <p>Education Document & Design Service</p>
+<nav>
+  <a href="#home">Home</a>
+  <a href="#services">Services</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="home">
+  <h1>Welcome to Education Service</h1>
+  <p>সব ধরনের ডিজিটাল ও শিক্ষামূলক পরিষেবা এক জায়গায়</p>
+</section>
+
 <div class="slider">
-  <script>
-const sliderImages = [
-  "file_0000000005a0821095cfdde735f27459.png",
-  "file_000000004b908211ad1887f5ed36181e.png",
-  "slider3.png"
-];
-
-let currentSlide = 0;
-
-setInterval(() => {
-  currentSlide = (currentSlide + 1) % sliderImages.length;
-  document.getElementById("slideImage").src =
-    sliderImages[currentSlide];
-}, 3000);
-  </script>
-
-
- <a href="#services" class="btn">সার্ভিস দেখুন</a>
+  <img id="slideImage" src="slider1.png" alt="Our Services">
 </div>
 
-<section id="services">
- <h2 class="section-title">আমাদের সার্ভিসসমূহ</h2>
+<section class="section" id="services">
+  <h2>Our Services</h2>
 
- <div class="services">
+  <div class="services">
 
-  <div class="service">
-   <h3>Project Front Page</h3>
-   <p>প্রজেক্টের সুন্দর ও প্রফেশনাল ফ্রন্ট পেজ।</p>
+    <div class="service">
+      <h3>Project Front Page</h3>
+      <button onclick="showService('Project Front Page')">View Service</button>
+    </div>
+
+    <div class="service">
+      <h3>Assignment Cover</h3>
+      <button onclick="showService('Assignment Cover')">View Service</button>
+    </div>
+
+    <div class="service">
+      <h3>Practical File Cover</h3>
+      <button onclick="showService('Practical File Cover')">View Service</button>
+    </div>
+
+    <div class="service">
+      <h3>School ID Card</h3>
+      <button onclick="showService('School ID Card')">View Service</button>
+    </div>
+
+    <div class="service">
+      <h3>Passport Photo</h3>
+      <button onclick="showService('Passport Photo')">View Service</button>
+    </div>
+
+    <div class="service">
+      <h3>Other Documents</h3>
+      <button onclick="showService('Other Documents')">View Service</button>
+    </div>
+
   </div>
 
-  <div class="service">
-   <h3>Assignment Cover</h3>
-   <p>অ্যাসাইনমেন্টের আকর্ষণীয় কভার ডিজাইন।</p>
+  <div id="serviceDetails">
+    <h3 id="selectedService"></h3>
+    <p>এই পরিষেবাটি সম্পর্কে বিস্তারিত জানতে Contact করুন।</p>
+    <button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+      Contact Now
+    </button>
   </div>
-
-  <div class="service">
-   <h3>Practical File Cover</h3>
-   <p>প্র্যাকটিক্যাল ফাইলের কভার তৈরি।</p>
-  </div>
-
-  <div class="service">
-   <h3>School ID Card</h3>
-   <p>স্কুল আইডি কার্ড ডিজাইন।</p>
-  </div>
-
-  <div class="service">
-   <h3>Passport Photo</h3>
-   <p>পাসপোর্ট সাইজ ছবি তৈরি ও ক্রপিং।</p>
-  </div>
-
-  <div class="service">
-   <h3>Other Documents</h3>
-   <p>অন্যান্য শিক্ষামূলক ডকুমেন্ট ডিজাইন।</p>
-  </div>
-
- </div>
 </section>
 
-<section class="about" id="about">
- <h2 class="section-title">আমাদের সম্পর্কে</h2>
- <p>শিক্ষার্থীদের বিভিন্ন শিক্ষামূলক ডকুমেন্ট
- সুন্দরভাবে তৈরি করার জন্য আমাদের এই উদ্যোগ।</p>
-</section>
-
-<section id="contact">
- <h2 class="section-title">যোগাযোগ</h2>
- <p>আপনার প্রয়োজনীয় কাজের জন্য আমাদের সঙ্গে যোগাযোগ করুন।</p>
+<section class="section" id="contact">
+  <h2>Contact Us</h2>
+  <p style="text-align:center">আপনার প্রয়োজনীয় পরিষেবার জন্য আমাদের সঙ্গে যোগাযোগ করুন।</p>
 </section>
 
 <footer>
- © 2026 Anubhab Das | Education Service
+  © 2026 Education Service | All Rights Reserved
 </footer>
 
 <script>
-const slides=[
- "আপনার শিক্ষামূলক কাজের বিশ্বস্ত ঠিকানা",
- "প্রজেক্ট ও অ্যাসাইনমেন্ট ডিজাইন",
- "স্টুডেন্ট ডকুমেন্ট ও ফটো সার্ভিস"
-];
-let current=0;
-setInterval(()=>{
- current=(current+1)%slides.length;
- document.getElementById("slider").textContent=slides[current];
-},3000);
+const sliderImages = ["slider1.png", "slider2.png"];
+let currentSlide = 0;
+
+setInterval(function(){
+  currentSlide = (currentSlide + 1) % sliderImages.length;
+  document.getElementById("slideImage").src = sliderImages[currentSlide];
+}, 3000);
+
+function showService(name){
+  document.getElementById("selectedService").textContent = name;
+  document.getElementById("serviceDetails").style.display = "block";
+  document.getElementById("serviceDetails").scrollIntoView({
+    behavior:"smooth",
+    block:"center"
+  });
+}
 </script>
 
 </body>
