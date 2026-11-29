@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anubhab Das | Education Service</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+ font-family:Arial,sans-serif;
+ background:#fffdf8;
+ color:#222;
+ line-height:1.6;
+}
+header{
+ background:#fff;
+ padding:15px 5%;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ gap:12px;
+ flex-wrap:wrap;
+ border-bottom:2px solid #d4af37;
+ position:sticky;
+ top:0;
+ z-index:10;
+}
+.logo{font-size:21px;font-weight:bold;color:#a47b12}
+nav a{
+ color:#222;text-decoration:none;
+ margin:5px 8px;font-size:14px;
+}
+.hero{
+ padding:35px 6%;
+ text-align:center;
+ background:linear-gradient(120deg,#fff8e5,#fff);
+}
+.profile{
+ width:110px;height:110px;border-radius:50%;
+ border:4px solid #d4af37;
+ margin:auto auto 12px;
+ display:flex;align-items:center;justify-content:center;
+ background:#f5e6bd;color:#8b6815;font-size:30px;
+}
+.hero h1{color:#9b7515;font-size:28px}
+.hero p{margin:8px 0 18px}
+.slider{
+ max-width:850px;margin:22px auto 0;
+ height:190px;border-radius:16px;
+ display:flex;align-items:center;justify-content:center;
+ background:linear-gradient(120deg,#b58a26,#f8e7b0,#9b741b);
+ color:#fff;text-align:center;padding:20px;
+ font-size:23px;font-weight:bold;
+}
+.btn{
+ display:inline-block;background:#b58a26;color:white;
+ padding:11px 22px;border-radius:7px;
+ text-decoration:none;margin-top:10px;
+}
+section{padding:35px 6%;text-align:center}
+.section-title{font-size:24px;color:#9b7515;margin-bottom:20px}
+.services{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+ gap:16px;max-width:1000px;margin:auto;
+}
+.service{
+ background:#fff;border:1px solid #ead9a6;
+ border-radius:12px;padding:22px 14px;
+ box-shadow:0 3px 12px #00000008;
+}
+.service h3{color:#8e6917;margin-bottom:8px}
+.service p{font-size:14px;color:#555}
+.about{background:#fff8e8}
+footer{
+ background:#222;color:#fff;text-align:center;
+ padding:20px;font-size:14px;
+}
+@media(max-width:600px){
+ header{justify-content:center}
+ nav{text-align:center}
+ .hero h1{font-size:24px}
+ .slider{height:150px;font-size:19px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <div class="logo">ANUBHAB DAS</div>
+ <nav>
+  <a href="#home">হোম</a>
+  <a href="#services">সার্ভিস</a>
+  <a href="#about">আমাদের সম্পর্কে</a>
+  <a href="#contact">যোগাযোগ</a>
+ </nav>
+</header>
+
+<div class="hero" id="home">
+ <div class="profile">AD</div>
+ <h1>অনুভব দাস</h1>
+ <p>Education Document & Design Service</p>
+
+ <div class="slider" id="slider">
+  আপনার শিক্ষামূলক কাজের বিশ্বস্ত ঠিকানা
+ </div>
+
+ <a href="#services" class="btn">সার্ভিস দেখুন</a>
+</div>
+
+<section id="services">
+ <h2 class="section-title">আমাদের সার্ভিসসমূহ</h2>
+
+ <div class="services">
+
+  <div class="service">
+   <h3>Project Front Page</h3>
+   <p>প্রজেক্টের সুন্দর ও প্রফেশনাল ফ্রন্ট পেজ।</p>
+  </div>
+
+  <div class="service">
+   <h3>Assignment Cover</h3>
+   <p>অ্যাসাইনমেন্টের আকর্ষণীয় কভার ডিজাইন।</p>
+  </div>
+
+  <div class="service">
+   <h3>Practical File Cover</h3>
+   <p>প্র্যাকটিক্যাল ফাইলের কভার তৈরি।</p>
+  </div>
+
+  <div class="service">
+   <h3>School ID Card</h3>
+   <p>স্কুল আইডি কার্ড ডিজাইন।</p>
+  </div>
+
+  <div class="service">
+   <h3>Passport Photo</h3>
+   <p>পাসপোর্ট সাইজ ছবি তৈরি ও ক্রপিং।</p>
+  </div>
+
+  <div class="service">
+   <h3>Other Documents</h3>
+   <p>অন্যান্য শিক্ষামূলক ডকুমেন্ট ডিজাইন।</p>
+  </div>
+
+ </div>
+</section>
+
+<section class="about" id="about">
+ <h2 class="section-title">আমাদের সম্পর্কে</h2>
+ <p>শিক্ষার্থীদের বিভিন্ন শিক্ষামূলক ডকুমেন্ট
+ সুন্দরভাবে তৈরি করার জন্য আমাদের এই উদ্যোগ।</p>
+</section>
+
+<section id="contact">
+ <h2 class="section-title">যোগাযোগ</h2>
+ <p>আপনার প্রয়োজনীয় কাজের জন্য আমাদের সঙ্গে যোগাযোগ করুন।</p>
+</section>
+
+<footer>
+ © 2026 Anubhab Das | Education Service
+</footer>
+
+<script>
+const slides=[
+ "আপনার শিক্ষামূলক কাজের বিশ্বস্ত ঠিকানা",
+ "প্রজেক্ট ও অ্যাসাইনমেন্ট ডিজাইন",
+ "স্টুডেন্ট ডকুমেন্ট ও ফটো সার্ভিস"
+];
+let current=0;
+setInterval(()=>{
+ current=(current+1)%slides.length;
+ document.getElementById("slider").textContent=slides[current];
+},3000);
+</script>
+
+</body>
+</html>
