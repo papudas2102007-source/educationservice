@@ -102,10 +102,23 @@ footer{
  <div class="profile">AD</div>
  <h1>অনুভব দাস</h1>
  <p>Education Document & Design Service</p>
+<div class="slider">
+  <script>
+const sliderImages = [
+  "file_0000000005a0821095cfdde735f27459.png",
+  "file_000000004b908211ad1887f5ed36181e.png",
+  "slider3.png"
+];
 
- <div class="slider" id="slider">
-  আপনার শিক্ষামূলক কাজের বিশ্বস্ত ঠিকানা
- </div>
+let currentSlide = 0;
+
+setInterval(() => {
+  currentSlide = (currentSlide + 1) % sliderImages.length;
+  document.getElementById("slideImage").src =
+    sliderImages[currentSlide];
+}, 3000);
+  </script>
+
 
  <a href="#services" class="btn">সার্ভিস দেখুন</a>
 </div>
